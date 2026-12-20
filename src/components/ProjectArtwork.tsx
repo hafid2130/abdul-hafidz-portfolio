@@ -15,7 +15,7 @@ export function ProjectArtwork({ project, className = '' }: ProjectArtworkProps)
       <div className={`relative overflow-hidden bg-zinc-900 ${className}`}>
         {!imgError ? (
           <img
-            src="/images/ai4y.jpg"
+            src="./images/ai4y.jpg"
             alt={project.title}
             referrerPolicy="no-referrer"
             onError={() => setImgError(true)}
