@@ -597,14 +597,14 @@ export const PROJECTS: ProjectItem[] = [
     demoType: 'gallery',
     galleryImages: [
       {
-        src: '/images/ai4y.jpg',
+        src: './images/ai4y.jpg',
         caption: {
           id: 'Presentasi proyek akhir tim peserta AI4Y Deep Learning: "Kriss Chatbot".',
           en: 'AI4Y Deep Learning student cohort final presentation: "Kriss Chatbot".',
         },
       },
       {
-        src: './images/kampus-merdeka.jpg',
+        src: '/images/kampus-merdeka.jpg',
         caption: {
           id: 'Sesi pendampingan teknis Kampus Merdeka — implementasi OpenCV dan Flask.',
           en: 'Kampus Merdeka technical mentoring session — OpenCV and Flask implementation.',
