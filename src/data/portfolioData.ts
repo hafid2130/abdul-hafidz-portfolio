@@ -612,8 +612,8 @@ export const PROJECTS: ProjectItem[] = [
           id: 'Sesi pendampingan teknis Kampus Merdeka — implementasi OpenCV dan Flask.',
           en: 'Kampus Merdeka technical mentoring session — OpenCV and Flask implementation.',
         },
-        */
       },
+      */
     ],
     summary: {
       id: 'Dokumentasi langsung program bimbingan Deep Learning (AI4Y) dan pendampingan teknis Kampus Merdeka (OpenCV & Flask) bersama peserta dari berbagai daerah.',
