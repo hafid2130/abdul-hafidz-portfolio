@@ -605,12 +605,14 @@ export const PROJECTS: ProjectItem[] = [
           en: 'AI4Y Deep Learning student cohort final presentation: "Kriss Chatbot".',
         },
       },
+      /*
       {
         src: assetUrl('images/kampus-merdeka.jpg'),
         caption: {
           id: 'Sesi pendampingan teknis Kampus Merdeka — implementasi OpenCV dan Flask.',
           en: 'Kampus Merdeka technical mentoring session — OpenCV and Flask implementation.',
         },
+        */
       },
     ],
     summary: {
