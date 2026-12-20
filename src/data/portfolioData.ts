@@ -605,7 +605,6 @@ export const PROJECTS: ProjectItem[] = [
           en: 'AI4Y Deep Learning student cohort final presentation: "Kriss Chatbot".',
         },
       },
-      /*
       {
         src: assetUrl('images/kampus-merdeka.jpg'),
         caption: {
@@ -613,7 +612,6 @@ export const PROJECTS: ProjectItem[] = [
           en: 'Kampus Merdeka technical mentoring session — OpenCV and Flask implementation.',
         },
       },
-      */
     ],
     summary: {
       id: 'Dokumentasi langsung program bimbingan Deep Learning (AI4Y) dan pendampingan teknis Kampus Merdeka (OpenCV & Flask) bersama peserta dari berbagai daerah.',
