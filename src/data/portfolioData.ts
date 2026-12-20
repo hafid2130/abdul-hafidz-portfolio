@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl';
+
 export type Lang = 'id' | 'en';
 
 export type ProjectCategory = 'all' | 'security-ai' | 'infrastructure' | 'web-apps' | 'education';
@@ -68,8 +70,8 @@ export const PROFILE = {
   githubUrl: 'https://github.com/hafid2130',
   repoUrl: 'https://github.com/hafid2130/abdul-hafidz-murtono-portofolio-website',
   livePortfolioUrl: 'https://abdul-hafidz-murtono-web-portofolio.netlify.app',
-  cvPdfUrl: '/assets/aistudio/CV_-_Abdul_Hafidz_Murtono_6709349e.pdf',
-  portraitUrl: './images/portrait-alt.jpg',
+  cvPdfUrl: assetUrl('assets/aistudio/CV_-_Abdul_Hafidz_Murtono_6709349e.pdf'),
+  portraitUrl: assetUrl('images/portrait-alt.jpg'),
 };
 
 export const UI_COPY = {
@@ -597,14 +599,14 @@ export const PROJECTS: ProjectItem[] = [
     demoType: 'gallery',
     galleryImages: [
       {
-        src: './images/ai4y.jpg',
+        src: assetUrl('images/ai4y.jpg'),
         caption: {
           id: 'Presentasi proyek akhir tim peserta AI4Y Deep Learning: "Kriss Chatbot".',
           en: 'AI4Y Deep Learning student cohort final presentation: "Kriss Chatbot".',
         },
       },
       {
-        src: '/images/kampus-merdeka.jpg',
+        src: assetUrl('images/kampus-merdeka.jpg'),
         caption: {
           id: 'Sesi pendampingan teknis Kampus Merdeka — implementasi OpenCV dan Flask.',
           en: 'Kampus Merdeka technical mentoring session — OpenCV and Flask implementation.',
