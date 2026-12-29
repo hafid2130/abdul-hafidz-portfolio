@@ -203,23 +203,29 @@ export function Hero({ lang, onSetLang, isDark, onToggleTheme }: HeroProps) {
 }
 
 export function MarqueeRibbon({ lang }: { lang: Lang }) {
-  const items = UI_COPY.marqueeItems[lang];
+  const leadItem =
+    lang === 'id'
+      ? '20+ Tahun Pengalaman Gabungan · Bisnis, IT & Edukasi Teknis'
+      : '20+ Years Combined Experience · Business, IT & Technical Education';
+  const items = [leadItem, ...UI_COPY.marqueeItems[lang]];
   const repeated = [...items, ...items];
 
   return (
     <div
       aria-hidden="true"
-      className="marquee-wrapper overflow-hidden border-b border-zinc-200/80 bg-zinc-100/70 py-4 dark:border-zinc-800/80 dark:bg-[#0F1117]"
+      className="border-b border-zinc-200/80 bg-zinc-100/70 py-4 dark:border-zinc-800/80 dark:bg-[#0F1117]"
     >
-      <div className="marquee-track">
-        {repeated.map((label, idx) => (
-          <div key={`${label}-${idx}`} className="flex items-center gap-8 pr-8">
-            <span className="font-serif text-sm italic text-zinc-700 dark:text-zinc-300 whitespace-nowrap">
-              {label}
-            </span>
-            <span className="text-xs text-zinc-400 dark:text-zinc-600">·</span>
-          </div>
-        ))}
+      <div className="marquee-wrapper mx-auto max-w-4xl overflow-hidden px-6 [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+        <div className="marquee-track">
+          {repeated.map((label, idx) => (
+            <div key={`${label}-${idx}`} className="flex items-center gap-8 pr-8">
+              <span className="font-serif text-sm italic text-zinc-700 dark:text-zinc-300 whitespace-nowrap">
+                {label}
+              </span>
+              <span className="text-xs text-zinc-400 dark:text-zinc-600">·</span>
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   );
